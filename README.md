@@ -8,7 +8,7 @@ Typical applications:
 
 Clone the Repo:
 ```
-git clone 
+git clone https://github.com/pletnevAE/clk_divider_to_freq.git
 ```
 
 ## Architecture
